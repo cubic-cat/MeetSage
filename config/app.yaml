@@ -1,0 +1,35 @@
+aliyun:
+  region_id: cn-beijing
+  endpoint: tingwu.cn-beijing.aliyuncs.com
+
+runtime:
+  output_dir: output
+  chunk_ms: 100
+  chunk_size: 3200
+  ws_timeout_seconds: 3
+  close_wait_seconds: 10
+  poll_interval_seconds: 5
+  poll_timeout_seconds: 600
+
+meeting_defaults:
+  source_language: cn
+  format: pcm
+  sample_rate: 16000
+  diarization_enabled: true
+  # Use a bounded default to reduce realtime over-segmentation.
+  # Increase this if your meetings usually involve more speakers.
+  speaker_count: 2
+  transcription_output_level: 2
+  translation_enabled: true
+  translation_target_languages:
+    - en
+  translation_output_level: 2
+  auto_chapters_enabled: true
+  meeting_assistance_enabled: true
+  meeting_assistance_types:
+    - Actions
+    - KeyInformation
+  summarization_enabled: true
+  summarization_types:
+    - Paragraph
+    - Conversational

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MeetSage 会议助手</title>
+    <link rel="stylesheet" href="./styles.css?v=20260421-5" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="profile">
+            <div class="profile-avatar">M</div>
+            <div>
+              <p class="profile-name">MeetSage</p>
+              <p class="profile-meta">会议纪要助手</p>
+            </div>
+          </div>
+
+          <button id="newMeetingButton" class="primary-sidebar-button" type="button">
+            <span class="button-icon">+</span>
+            <span>新建会议</span>
+          </button>
+
+          <div class="sidebar-menu">
+            <button class="menu-item active" type="button">会议空间</button>
+          </div>
+        </div>
+
+        <div class="sidebar-history">
+          <div class="history-header">
+            <p class="history-label">历史会议</p>
+            <button id="refreshButton" class="ghost-sidebar-button" type="button">刷新</button>
+          </div>
+
+          <label class="history-search">
+            <input id="searchInput" type="search" placeholder="搜索会议 / TaskId" />
+          </label>
+
+          <div class="history-filters">
+            <button class="filter-chip active" data-filter="all" type="button">全部</button>
+            <button class="filter-chip" data-filter="active" type="button">进行中</button>
+            <button class="filter-chip" data-filter="completed" type="button">已结束</button>
+            <button class="filter-chip" data-filter="archived" type="button">已归档</button>
+          </div>
+
+          <div id="historyList" class="history-list"></div>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="footer-user">
+            <span class="footer-user-avatar">U</span>
+            <span>Lappy10235101</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="workspace-header">
+          <div class="workspace-title">
+            <button class="header-icon" type="button">←</button>
+            <div>
+              <h1 id="workspaceHeading">工作台</h1>
+              <p id="workspaceSubheading">实时转写、发言人区分、翻译与总结统一呈现</p>
+            </div>
+          </div>
+        </header>
+
+        <section id="workspaceBody" class="workspace-body"></section>
+      </main>
+    </div>
+
+    <template id="historyItemTemplate">
+      <article class="history-item">
+        <div class="history-item-dot"></div>
+        <button class="history-item-select" type="button">
+          <div class="history-item-main">
+            <div class="history-item-title"></div>
+            <div class="history-item-time"></div>
+            <div class="history-item-meta-row">
+              <span class="history-item-id"></span>
+              <span class="history-inline-status"></span>
+            </div>
+          </div>
+        </button>
+        <div class="history-item-actions">
+          <button class="history-item-menu-trigger" type="button" aria-label="更多操作">…</button>
+          <div class="history-item-menu" hidden>
+            <button class="history-item-menu-button" data-history-action="archive" type="button">归档</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js?v=20260421-5" type="module"></script>
+  </body>
+</html>

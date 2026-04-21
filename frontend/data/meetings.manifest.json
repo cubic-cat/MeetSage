@@ -1,0 +1,447 @@
+{
+  "generatedAt": "2026-04-21T08:50:45.559821+00:00",
+  "meetings": [
+    {
+      "taskId": "f1bffc600868490cb9b28f39efb18064",
+      "taskStatus": "COMPLETED",
+      "title": "科学制定薪酬制度：基于岗位价值的公平分配",
+      "modifiedAt": "2026-04-21T08:50:45.547381+00:00",
+      "paths": {
+        "taskInfoPath": "../output/f1bffc600868490cb9b28f39efb18064/task-info.json",
+        "transcriptionPath": "../output/f1bffc600868490cb9b28f39efb18064/Transcription.json",
+        "summarizationPath": "../output/f1bffc600868490cb9b28f39efb18064/Summarization.json",
+        "meetingAssistancePath": "../output/f1bffc600868490cb9b28f39efb18064/MeetingAssistance.json",
+        "autoChaptersPath": "../output/f1bffc600868490cb9b28f39efb18064/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "ef10a9c6b3b14ed196ece7559fe7110b",
+      "taskStatus": "COMPLETED",
+      "title": "薪酬制定与信息技术：平衡公平与期望",
+      "modifiedAt": "2026-04-21T08:46:32.852439+00:00",
+      "paths": {
+        "taskInfoPath": "../output/ef10a9c6b3b14ed196ece7559fe7110b/task-info.json",
+        "transcriptionPath": "../output/ef10a9c6b3b14ed196ece7559fe7110b/Transcription.json",
+        "summarizationPath": "../output/ef10a9c6b3b14ed196ece7559fe7110b/Summarization.json",
+        "meetingAssistancePath": "../output/ef10a9c6b3b14ed196ece7559fe7110b/MeetingAssistance.json",
+        "autoChaptersPath": "../output/ef10a9c6b3b14ed196ece7559fe7110b/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "be8e904f2bad480c8008ce4898e6f1bc",
+      "taskStatus": "COMPLETED",
+      "title": "构建科学薪酬体系，激发员工热情",
+      "modifiedAt": "2026-04-21T08:39:02.875087+00:00",
+      "paths": {
+        "taskInfoPath": "../output/be8e904f2bad480c8008ce4898e6f1bc/task-info.json",
+        "transcriptionPath": "../output/be8e904f2bad480c8008ce4898e6f1bc/Transcription.json",
+        "summarizationPath": "../output/be8e904f2bad480c8008ce4898e6f1bc/Summarization.json",
+        "meetingAssistancePath": "../output/be8e904f2bad480c8008ce4898e6f1bc/MeetingAssistance.json",
+        "autoChaptersPath": "../output/be8e904f2bad480c8008ce4898e6f1bc/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "17f0678906a74df7823175158dbef201",
+      "taskStatus": "COMPLETED",
+      "title": "刘强东创业与薪酬制度创新",
+      "modifiedAt": "2026-04-21T08:34:23.488302+00:00",
+      "paths": {
+        "taskInfoPath": "../output/17f0678906a74df7823175158dbef201/task-info.json",
+        "transcriptionPath": "../output/17f0678906a74df7823175158dbef201/Transcription.json",
+        "summarizationPath": "../output/17f0678906a74df7823175158dbef201/Summarization.json",
+        "meetingAssistancePath": "../output/17f0678906a74df7823175158dbef201/MeetingAssistance.json",
+        "autoChaptersPath": "../output/17f0678906a74df7823175158dbef201/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "e717366d055544d0a497971bcd1a2b61",
+      "taskStatus": "COMPLETED",
+      "title": "接客服务视频案例：北京六环外行程",
+      "modifiedAt": "2026-04-21T08:30:14.586593+00:00",
+      "paths": {
+        "taskInfoPath": "../output/e717366d055544d0a497971bcd1a2b61/task-info.json",
+        "transcriptionPath": "../output/e717366d055544d0a497971bcd1a2b61/Transcription.json",
+        "summarizationPath": "../output/e717366d055544d0a497971bcd1a2b61/Summarization.json",
+        "meetingAssistancePath": "../output/e717366d055544d0a497971bcd1a2b61/MeetingAssistance.json",
+        "autoChaptersPath": "../output/e717366d055544d0a497971bcd1a2b61/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "2a9334f524634994b15561d0e721a29e",
+      "taskStatus": "COMPLETED",
+      "title": "寻求过去一年健康挑战的支持与帮助",
+      "modifiedAt": "2026-04-21T08:22:58.236553+00:00",
+      "paths": {
+        "taskInfoPath": "../output/2a9334f524634994b15561d0e721a29e/task-info.json",
+        "transcriptionPath": "../output/2a9334f524634994b15561d0e721a29e/Transcription.json",
+        "summarizationPath": "../output/2a9334f524634994b15561d0e721a29e/Summarization.json",
+        "meetingAssistancePath": "../output/2a9334f524634994b15561d0e721a29e/MeetingAssistance.json",
+        "autoChaptersPath": "../output/2a9334f524634994b15561d0e721a29e/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "087fa3ba2f0d4293ac422688a27d0fea",
+      "taskStatus": "COMPLETED",
+      "title": "公司薪酬体系与成本控制问题探讨",
+      "modifiedAt": "2026-04-21T08:11:19.428716+00:00",
+      "paths": {
+        "taskInfoPath": "../output/087fa3ba2f0d4293ac422688a27d0fea/task-info.json",
+        "transcriptionPath": "../output/087fa3ba2f0d4293ac422688a27d0fea/Transcription.json",
+        "summarizationPath": "../output/087fa3ba2f0d4293ac422688a27d0fea/Summarization.json",
+        "meetingAssistancePath": "../output/087fa3ba2f0d4293ac422688a27d0fea/MeetingAssistance.json",
+        "autoChaptersPath": "../output/087fa3ba2f0d4293ac422688a27d0fea/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "426c988538ac4301affc4058d7e0510a",
+      "taskStatus": "COMPLETED",
+      "title": "薪酬制定策略与公司目标统一",
+      "modifiedAt": "2026-04-21T08:01:50.268515+00:00",
+      "paths": {
+        "taskInfoPath": "../output/426c988538ac4301affc4058d7e0510a/task-info.json",
+        "transcriptionPath": "../output/426c988538ac4301affc4058d7e0510a/Transcription.json",
+        "summarizationPath": "../output/426c988538ac4301affc4058d7e0510a/Summarization.json",
+        "meetingAssistancePath": "../output/426c988538ac4301affc4058d7e0510a/MeetingAssistance.json",
+        "autoChaptersPath": "../output/426c988538ac4301affc4058d7e0510a/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "cb3160b847414eb6a63dde9c300c981f",
+      "taskStatus": "COMPLETED",
+      "title": "工作改进与团队激励措施",
+      "modifiedAt": "2026-04-21T06:50:57.927539+00:00",
+      "paths": {
+        "taskInfoPath": "../output/cb3160b847414eb6a63dde9c300c981f/task-info.json",
+        "transcriptionPath": "../output/cb3160b847414eb6a63dde9c300c981f/Transcription.json",
+        "summarizationPath": "../output/cb3160b847414eb6a63dde9c300c981f/Summarization.json",
+        "meetingAssistancePath": "../output/cb3160b847414eb6a63dde9c300c981f/MeetingAssistance.json",
+        "autoChaptersPath": "../output/cb3160b847414eb6a63dde9c300c981f/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "67b88ac5a5ab4f54a21e826f58d9c8a1",
+      "taskStatus": "COMPLETED",
+      "title": "数值、年终奖与表达能力：职场成功的关键",
+      "modifiedAt": "2026-04-21T06:40:03.718967+00:00",
+      "paths": {
+        "taskInfoPath": "../output/67b88ac5a5ab4f54a21e826f58d9c8a1/task-info.json",
+        "transcriptionPath": "../output/67b88ac5a5ab4f54a21e826f58d9c8a1/Transcription.json",
+        "summarizationPath": "../output/67b88ac5a5ab4f54a21e826f58d9c8a1/Summarization.json",
+        "meetingAssistancePath": "../output/67b88ac5a5ab4f54a21e826f58d9c8a1/MeetingAssistance.json",
+        "autoChaptersPath": "../output/67b88ac5a5ab4f54a21e826f58d9c8a1/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "3b25ea43c6d74fc0a08bcd5b2230bd59",
+      "taskStatus": "COMPLETED",
+      "title": "系统化考核文化旅游业，量化个人成长与理念理解",
+      "modifiedAt": "2026-04-21T04:05:54.905588+00:00",
+      "paths": {
+        "taskInfoPath": "../output/3b25ea43c6d74fc0a08bcd5b2230bd59/task-info.json",
+        "transcriptionPath": "../output/3b25ea43c6d74fc0a08bcd5b2230bd59/Transcription.json",
+        "summarizationPath": "../output/3b25ea43c6d74fc0a08bcd5b2230bd59/Summarization.json",
+        "meetingAssistancePath": "../output/3b25ea43c6d74fc0a08bcd5b2230bd59/MeetingAssistance.json",
+        "autoChaptersPath": "../output/3b25ea43c6d74fc0a08bcd5b2230bd59/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "a6b48d33942f485c8f935b233c45d2c2",
+      "taskStatus": "COMPLETED",
+      "title": "健康为本：茶品标准与品质提升之道",
+      "modifiedAt": "2026-04-21T03:57:00.139816+00:00",
+      "paths": {
+        "taskInfoPath": "../output/a6b48d33942f485c8f935b233c45d2c2/task-info.json",
+        "transcriptionPath": "../output/a6b48d33942f485c8f935b233c45d2c2/Transcription.json",
+        "summarizationPath": "../output/a6b48d33942f485c8f935b233c45d2c2/Summarization.json",
+        "meetingAssistancePath": "../output/a6b48d33942f485c8f935b233c45d2c2/MeetingAssistance.json",
+        "autoChaptersPath": "../output/a6b48d33942f485c8f935b233c45d2c2/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "636fd580d08243f39939f70f46e4a7ca",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-21T03:50:42.236818+00:00",
+      "paths": {
+        "taskInfoPath": "../output/636fd580d08243f39939f70f46e4a7ca/task-info.json",
+        "transcriptionPath": "../output/636fd580d08243f39939f70f46e4a7ca/Transcription.json",
+        "summarizationPath": "../output/636fd580d08243f39939f70f46e4a7ca/Summarization.json",
+        "meetingAssistancePath": "../output/636fd580d08243f39939f70f46e4a7ca/MeetingAssistance.json",
+        "autoChaptersPath": "../output/636fd580d08243f39939f70f46e4a7ca/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "4a25ba596a6b45e3a63964df77b268d7",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-21T03:44:13.493773+00:00",
+      "paths": {
+        "taskInfoPath": "../output/4a25ba596a6b45e3a63964df77b268d7/task-info.json",
+        "transcriptionPath": "../output/4a25ba596a6b45e3a63964df77b268d7/Transcription.json",
+        "summarizationPath": "../output/4a25ba596a6b45e3a63964df77b268d7/Summarization.json",
+        "meetingAssistancePath": "../output/4a25ba596a6b45e3a63964df77b268d7/MeetingAssistance.json",
+        "autoChaptersPath": "../output/4a25ba596a6b45e3a63964df77b268d7/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "78c39ac4eb2e43419abaa163e5670119",
+      "taskStatus": "COMPLETED",
+      "title": "文化理念量化考核系统：促进个人成长与理念实践",
+      "modifiedAt": "2026-04-21T03:43:40.011845+00:00",
+      "paths": {
+        "taskInfoPath": "../output/78c39ac4eb2e43419abaa163e5670119/task-info.json",
+        "transcriptionPath": "../output/78c39ac4eb2e43419abaa163e5670119/Transcription.json",
+        "summarizationPath": "../output/78c39ac4eb2e43419abaa163e5670119/Summarization.json",
+        "meetingAssistancePath": "../output/78c39ac4eb2e43419abaa163e5670119/MeetingAssistance.json",
+        "autoChaptersPath": "../output/78c39ac4eb2e43419abaa163e5670119/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "36ac5dbe30294af38867f244bc9a68d3",
+      "taskStatus": "COMPLETED",
+      "title": "公司发展与部门评价：确保员工收入稳定增长",
+      "modifiedAt": "2026-04-21T03:36:28.678517+00:00",
+      "paths": {
+        "taskInfoPath": "../output/36ac5dbe30294af38867f244bc9a68d3/task-info.json",
+        "transcriptionPath": "../output/36ac5dbe30294af38867f244bc9a68d3/Transcription.json",
+        "summarizationPath": "../output/36ac5dbe30294af38867f244bc9a68d3/Summarization.json",
+        "meetingAssistancePath": "../output/36ac5dbe30294af38867f244bc9a68d3/MeetingAssistance.json",
+        "autoChaptersPath": "../output/36ac5dbe30294af38867f244bc9a68d3/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "7a5880be606d4632a4042566b9fa5355",
+      "taskStatus": "COMPLETED",
+      "title": "年终奖评定与内部沟通的重要性",
+      "modifiedAt": "2026-04-21T03:19:19.044062+00:00",
+      "paths": {
+        "taskInfoPath": "../output/7a5880be606d4632a4042566b9fa5355/task-info.json",
+        "transcriptionPath": "../output/7a5880be606d4632a4042566b9fa5355/Transcription.json",
+        "summarizationPath": "../output/7a5880be606d4632a4042566b9fa5355/Summarization.json",
+        "meetingAssistancePath": "../output/7a5880be606d4632a4042566b9fa5355/MeetingAssistance.json",
+        "autoChaptersPath": "../output/7a5880be606d4632a4042566b9fa5355/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "97174c37018646e79eeb441a52e7d513",
+      "taskStatus": "COMPLETED",
+      "title": "公司年度发展回顾与个人评价规划",
+      "modifiedAt": "2026-04-21T03:15:19.443575+00:00",
+      "paths": {
+        "taskInfoPath": "../output/97174c37018646e79eeb441a52e7d513/task-info.json",
+        "transcriptionPath": "../output/97174c37018646e79eeb441a52e7d513/Transcription.json",
+        "summarizationPath": "../output/97174c37018646e79eeb441a52e7d513/Summarization.json",
+        "meetingAssistancePath": "../output/97174c37018646e79eeb441a52e7d513/MeetingAssistance.json",
+        "autoChaptersPath": "../output/97174c37018646e79eeb441a52e7d513/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "1c90416c6fba4e5b90e8f1ad7845abe0",
+      "taskStatus": "COMPLETED",
+      "title": "团队协作与技术挑战：声纹识别与会议纪要转写",
+      "modifiedAt": "2026-04-17T10:04:58.889747+00:00",
+      "paths": {
+        "taskInfoPath": "../output/1c90416c6fba4e5b90e8f1ad7845abe0/task-info.json",
+        "transcriptionPath": "../output/1c90416c6fba4e5b90e8f1ad7845abe0/Transcription.json",
+        "summarizationPath": "../output/1c90416c6fba4e5b90e8f1ad7845abe0/Summarization.json",
+        "meetingAssistancePath": "../output/1c90416c6fba4e5b90e8f1ad7845abe0/MeetingAssistance.json",
+        "autoChaptersPath": "../output/1c90416c6fba4e5b90e8f1ad7845abe0/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "cd383f93b9234182ab08f0e49b62cc38",
+      "taskStatus": "COMPLETED",
+      "title": "团队协作与平台价值：共创项目成功",
+      "modifiedAt": "2026-04-17T09:52:06.724675+00:00",
+      "paths": {
+        "taskInfoPath": "../output/cd383f93b9234182ab08f0e49b62cc38/task-info.json",
+        "transcriptionPath": "../output/cd383f93b9234182ab08f0e49b62cc38/Transcription.json",
+        "summarizationPath": "../output/cd383f93b9234182ab08f0e49b62cc38/Summarization.json",
+        "meetingAssistancePath": "../output/cd383f93b9234182ab08f0e49b62cc38/MeetingAssistance.json",
+        "autoChaptersPath": "../output/cd383f93b9234182ab08f0e49b62cc38/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "5f7925f3a15b460f8600fcf15c3132e6",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-17T09:39:54.410095+00:00",
+      "paths": {
+        "taskInfoPath": "../output/5f7925f3a15b460f8600fcf15c3132e6/task-info.json",
+        "transcriptionPath": null,
+        "summarizationPath": null,
+        "meetingAssistancePath": null,
+        "autoChaptersPath": null
+      }
+    },
+    {
+      "taskId": "c27253cd9c5d40dc84251a35fa5dab48",
+      "taskStatus": "COMPLETED",
+      "title": "初次会议：适度交流，观察为先",
+      "modifiedAt": "2026-04-17T08:57:11.765270+00:00",
+      "paths": {
+        "taskInfoPath": "../output/c27253cd9c5d40dc84251a35fa5dab48/task-info.json",
+        "transcriptionPath": "../output/c27253cd9c5d40dc84251a35fa5dab48/Transcription.json",
+        "summarizationPath": "../output/c27253cd9c5d40dc84251a35fa5dab48/Summarization.json",
+        "meetingAssistancePath": "../output/c27253cd9c5d40dc84251a35fa5dab48/MeetingAssistance.json",
+        "autoChaptersPath": "../output/c27253cd9c5d40dc84251a35fa5dab48/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "b1d1a465fe424fa4b7f1bbe812239832",
+      "taskStatus": "COMPLETED",
+      "title": "时间管理与日常规划",
+      "modifiedAt": "2026-04-17T08:52:08.664653+00:00",
+      "paths": {
+        "taskInfoPath": "../output/b1d1a465fe424fa4b7f1bbe812239832/task-info.json",
+        "transcriptionPath": "../output/b1d1a465fe424fa4b7f1bbe812239832/Transcription.json",
+        "summarizationPath": "../output/b1d1a465fe424fa4b7f1bbe812239832/Summarization.json",
+        "meetingAssistancePath": "../output/b1d1a465fe424fa4b7f1bbe812239832/MeetingAssistance.json",
+        "autoChaptersPath": "../output/b1d1a465fe424fa4b7f1bbe812239832/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "0c643024b9654142905cad1d6c01883d",
+      "taskStatus": "COMPLETED",
+      "title": "繁忙日程中的个人成长规划",
+      "modifiedAt": "2026-04-17T08:31:31.288363+00:00",
+      "paths": {
+        "taskInfoPath": "../output/0c643024b9654142905cad1d6c01883d/task-info.json",
+        "transcriptionPath": "../output/0c643024b9654142905cad1d6c01883d/Transcription.json",
+        "summarizationPath": "../output/0c643024b9654142905cad1d6c01883d/Summarization.json",
+        "meetingAssistancePath": "../output/0c643024b9654142905cad1d6c01883d/MeetingAssistance.json",
+        "autoChaptersPath": "../output/0c643024b9654142905cad1d6c01883d/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "72049c5beada48049ab04b5de4e0bcdb",
+      "taskStatus": "COMPLETED",
+      "title": "连续三天课程录制弥补间隔，鼓励深入学习",
+      "modifiedAt": "2026-04-17T08:04:08.044018+00:00",
+      "paths": {
+        "taskInfoPath": "../output/72049c5beada48049ab04b5de4e0bcdb/task-info.json",
+        "transcriptionPath": "../output/72049c5beada48049ab04b5de4e0bcdb/Transcription.json",
+        "summarizationPath": "../output/72049c5beada48049ab04b5de4e0bcdb/Summarization.json",
+        "meetingAssistancePath": "../output/72049c5beada48049ab04b5de4e0bcdb/MeetingAssistance.json",
+        "autoChaptersPath": "../output/72049c5beada48049ab04b5de4e0bcdb/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "94e74873d555441ba08d1fa342d368c3",
+      "taskStatus": "COMPLETED",
+      "title": "考公务员与国企就业：专业人才需求及社科背景机遇",
+      "modifiedAt": "2026-04-17T07:43:27.950468+00:00",
+      "paths": {
+        "taskInfoPath": "../output/94e74873d555441ba08d1fa342d368c3/task-info.json",
+        "transcriptionPath": "../output/94e74873d555441ba08d1fa342d368c3/Transcription.json",
+        "summarizationPath": "../output/94e74873d555441ba08d1fa342d368c3/Summarization.json",
+        "meetingAssistancePath": "../output/94e74873d555441ba08d1fa342d368c3/MeetingAssistance.json",
+        "autoChaptersPath": "../output/94e74873d555441ba08d1fa342d368c3/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "7abca039ed0048b2904711e29c61d799",
+      "taskStatus": "COMPLETED",
+      "title": "疫情下职业选择与山东人高收入追求",
+      "modifiedAt": "2026-04-17T06:58:03.415320+00:00",
+      "paths": {
+        "taskInfoPath": "../output/7abca039ed0048b2904711e29c61d799/task-info.json",
+        "transcriptionPath": "../output/7abca039ed0048b2904711e29c61d799/Transcription.json",
+        "summarizationPath": "../output/7abca039ed0048b2904711e29c61d799/Summarization.json",
+        "meetingAssistancePath": "../output/7abca039ed0048b2904711e29c61d799/MeetingAssistance.json",
+        "autoChaptersPath": "../output/7abca039ed0048b2904711e29c61d799/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "9a17473943224c388ed52c7bcf96bfa2",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-17T06:44:10.020742+00:00",
+      "paths": {
+        "taskInfoPath": "../output/9a17473943224c388ed52c7bcf96bfa2/task-info.json",
+        "transcriptionPath": "../output/9a17473943224c388ed52c7bcf96bfa2/Transcription.json",
+        "summarizationPath": "../output/9a17473943224c388ed52c7bcf96bfa2/Summarization.json",
+        "meetingAssistancePath": "../output/9a17473943224c388ed52c7bcf96bfa2/MeetingAssistance.json",
+        "autoChaptersPath": "../output/9a17473943224c388ed52c7bcf96bfa2/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "3367a7d66f1049cab94d313091fcee9f",
+      "taskStatus": "COMPLETED",
+      "title": "坚强品质的认可与倾听的重要性",
+      "modifiedAt": "2026-04-17T06:42:57.203342+00:00",
+      "paths": {
+        "taskInfoPath": "../output/3367a7d66f1049cab94d313091fcee9f/task-info.json",
+        "transcriptionPath": "../output/3367a7d66f1049cab94d313091fcee9f/Transcription.json",
+        "summarizationPath": "../output/3367a7d66f1049cab94d313091fcee9f/Summarization.json",
+        "meetingAssistancePath": "../output/3367a7d66f1049cab94d313091fcee9f/MeetingAssistance.json",
+        "autoChaptersPath": "../output/3367a7d66f1049cab94d313091fcee9f/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "d90ea050f425421bbd62fe903273f667",
+      "taskStatus": "COMPLETED",
+      "title": "植物肉行业探索与职业规划思考",
+      "modifiedAt": "2026-04-17T06:25:15.403317+00:00",
+      "paths": {
+        "taskInfoPath": "../output/d90ea050f425421bbd62fe903273f667/task-info.json",
+        "transcriptionPath": "../output/d90ea050f425421bbd62fe903273f667/Transcription.json",
+        "summarizationPath": "../output/d90ea050f425421bbd62fe903273f667/Summarization.json",
+        "meetingAssistancePath": "../output/d90ea050f425421bbd62fe903273f667/MeetingAssistance.json",
+        "autoChaptersPath": "../output/d90ea050f425421bbd62fe903273f667/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "19cbc636737942e9b6308c45ab8d3856",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-17T03:09:22.238085+00:00",
+      "paths": {
+        "taskInfoPath": "../output/19cbc636737942e9b6308c45ab8d3856/task-info.json",
+        "transcriptionPath": "../output/19cbc636737942e9b6308c45ab8d3856/Transcription.json",
+        "summarizationPath": "../output/19cbc636737942e9b6308c45ab8d3856/Summarization.json",
+        "meetingAssistancePath": "../output/19cbc636737942e9b6308c45ab8d3856/MeetingAssistance.json",
+        "autoChaptersPath": "../output/19cbc636737942e9b6308c45ab8d3856/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "c5e686feaade4e6d8edf273079a4fc22",
+      "taskStatus": "COMPLETED",
+      "title": "会议系统设计与游戏体验计划",
+      "modifiedAt": "2026-04-16T10:33:10.539459+00:00",
+      "paths": {
+        "taskInfoPath": "../output/c5e686feaade4e6d8edf273079a4fc22/task-info.json",
+        "transcriptionPath": "../output/c5e686feaade4e6d8edf273079a4fc22/Transcription.json",
+        "summarizationPath": "../output/c5e686feaade4e6d8edf273079a4fc22/Summarization.json",
+        "meetingAssistancePath": "../output/c5e686feaade4e6d8edf273079a4fc22/MeetingAssistance.json",
+        "autoChaptersPath": "../output/c5e686feaade4e6d8edf273079a4fc22/AutoChapters.json"
+      }
+    },
+    {
+      "taskId": "2d90b8f1401f423ea5bbbbc3bb1b87b3",
+      "taskStatus": "COMPLETED",
+      "title": "",
+      "modifiedAt": "2026-04-16T08:07:50.190970+00:00",
+      "paths": {
+        "taskInfoPath": "../output/2d90b8f1401f423ea5bbbbc3bb1b87b3/task-info.json",
+        "transcriptionPath": null,
+        "summarizationPath": null,
+        "meetingAssistancePath": null,
+        "autoChaptersPath": null
+      }
+    },
+    {
+      "taskId": "61d69a929c884ba7a9a85e1f075bbcc4",
+      "taskStatus": "COMPLETED",
+      "title": "涉外人才实践项目细节探讨",
+      "modifiedAt": "2026-04-16T07:36:30.501951+00:00",
+      "paths": {
+        "taskInfoPath": "../output/61d69a929c884ba7a9a85e1f075bbcc4/task-info.json",
+        "transcriptionPath": "../output/61d69a929c884ba7a9a85e1f075bbcc4/Transcription.json",
+        "summarizationPath": "../output/61d69a929c884ba7a9a85e1f075bbcc4/Summarization.json",
+        "meetingAssistancePath": "../output/61d69a929c884ba7a9a85e1f075bbcc4/MeetingAssistance.json",
+        "autoChaptersPath": "../output/61d69a929c884ba7a9a85e1f075bbcc4/AutoChapters.json"
+      }
+    }
+  ]
+}
